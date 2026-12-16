@@ -24,7 +24,7 @@ export const headerData = {
         },
         {
           text: 'Marker Gene (Amplicon) Analysis',
-          href: 'https://amplicon-docs.qiime2.org',
+          href: 'https://docs.qiime2.org',
           external: true
         },
         {
