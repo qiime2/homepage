@@ -34,7 +34,7 @@ export const headerData = {
         },
         {
           text: 'The Stacks: all documentation',
-          href: 'https://library.rachis.org/docs',
+          href: 'https://library.rachis.org/stacks',
           external: true
         }
       ]
